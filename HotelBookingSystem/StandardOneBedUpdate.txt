@@ -1,6 +1,6 @@
 101 0 Ahmad Zaidan 708-555-0001 3 299.97
 102 0 George Dunn 430-555-1234 7 631.68
-103 0 Greggory Harper 708-555-6854 5 451.2
+103 1 None None None 0 0
 104 1 None None None 0 0
 105 1 None None None 0 0
 106 1 None None None 0 0
