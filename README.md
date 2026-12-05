@@ -5,6 +5,8 @@ I made this project as a final project for a former course, Advanced Computer Sc
 
 ## How it works
 
+[Here is a video explanation of the program.](https://drive.google.com/file/d/1Ab34imQApyjoyfpniTPNXSTqTq6iEYs-/view?usp=sharing)
+
 ### "Database" setup
 Arrays are declared corresponding to room types, and associated files are opened.
 
@@ -20,6 +22,9 @@ fillArray is a helper function that puts the information into the associated arr
 
 ### User input
 
+[Here is a demonstration of the user input.](https://drive.google.com/file/d/1RnI8vQq5GyOvsiusNTar-PA4e59OPhKy/view?usp=sharing)
+
+The user is prompted for which room they would like to book, their name, contact information, and age. The program verifies room availability and calculates pricing. A receipt is output for the user, and their information is stored in an updated file.
 
 ## Reflection
 When I originally built this project, I did not know about databases such as SQL. The program utilizes a rudimentary database made up of multiple text files, structs, and arrays to organize the information. I plan to revisit the project, and implement a proper database. This would vastly improve the project, simplifying much of the logic and operations.
